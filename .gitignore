@@ -1,0 +1,4 @@
+psenv/
+__pycache__/
+.env
+.venv

@@ -1,0 +1,12 @@
+Area: 52000
+Perimeter: 860
+Major Axis Length: 325
+Minor Axis Length: 190
+Convex Area: 53500
+Equiv Diameter: 258
+Eccentricity: 0.88
+Solidity: 0.97
+Extent: 0.78
+Roundness: 0.62
+Aspect Ratio: 1.71
+Compactness: 0.80
